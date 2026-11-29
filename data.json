@@ -1,0 +1,477 @@
+{
+  "profile": {
+    "name": "Md. Neam Mia",
+    "title": "",
+    "headerTitle": "CSE Student",
+    "position": "Computer Science & Engineering Student",
+    "institution": "Bangladesh University of Business and Technology",
+    "institutionUrl": "https://example.edu",
+    "institutionLink": "none",
+    "tagline": "Your tagline, e.g. Open to internships and collaborations",
+    "address": "Dhaka, Bangladesh",
+    "email": "22235103602@cse.bubt.edu.bd",
+    "avatarUrl": "Images/Photo.jpeg",
+    "avatarShape": "rounded",
+    "cvUrl": "MD_NEAM_MIA.pdf",
+    
+    "yearsExperience": "",
+    "socialLinks": [
+      {
+        "name": "Email",
+        "url": "mailto:22235103602@cse.bubt.edu.bd"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/NEamRoHan"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/neamrohan"
+      },
+      {
+        "name": "Codeforces",
+        "url": "https://codeforces.com/"
+      },
+      {
+        "name": "HackerRank",
+        "url": "https://www.hackerrank.com/"
+      }
+    ],
+    "focusTags": [
+      {
+        "text": "Keyword One",
+        "color": "blue",
+        "icon": "fas fa-dna"
+      },
+      {
+        "text": "Keyword Two",
+        "color": "teal",
+        "icon": "fas fa-virus"
+      },
+      {
+        "text": "Keyword Three",
+        "color": "violet",
+        "icon": "fas fa-microscope"
+      },
+      {
+        "text": "Keyword Four",
+        "color": "amber",
+        "icon": "fas fa-laptop-code"
+      },
+      {
+        "text": "Keyword Five",
+        "color": "rose",
+        "icon": "fas fa-chart-line"
+      },
+      {
+        "text": "Keyword Six",
+        "color": "emerald",
+        "icon": "fas fa-flask"
+      }
+    ],
+    "researchInterests": "Describe your main interests here. This text appears in the large card of the Research Focus section.",
+    "researchPhilosophy": "Describe how you approach a problem: your method, your values, how you work with others.",
+    "currentResearch": "Describe what you are working on right now.",
+    "contactIntro": "Feel free to reach out for collaborations, questions, or opportunities.",
+    "contactSubject": "Message from your portfolio website",
+    "hero": {
+      "showTree": true,
+      "photoPos": {
+        "desktop": "left",
+        "mobile": "left"
+      },
+      "align": {
+        "desktop": "left",
+        "mobile": "left"
+      },
+      "bgType": "default",
+      "overlay": 0,
+      "showTagline": true,
+      "showInstitution": true,
+      "showAddress": true,
+      "showEmail": true,
+      "showSocial": true,
+      "showCv": true,
+      "slide": true
+    }
+  },
+  "aboutMe": {
+    "title": "Hi,This is Neam",
+    "subtitle": "A one-line summary of who you are",
+    "description": "First paragraph about you.\n\nSecond paragraph: your journey, interests and goals.",
+    "left": false
+  },
+  "metrics": [
+    {
+      "enabled": true,
+      "source": "manual",
+      "value": "4",
+      "label": "Projects"
+    },
+    {
+      "enabled": true,
+      "source": "manual",
+      "value": "3.81",
+      "label": "CGPA (out of 4.00)"
+    },
+    {
+      "enabled": true,
+      "source": "manual",
+      "value": "2",
+      "label": "Certifications & Training"
+    }
+  ],
+  "news": [
+    {
+      "date": "Nov 2026",
+      "text": "Your most recent update goes here."
+    },
+    {
+      "date": "Sep 2026",
+      "text": "Another update."
+    },
+    {
+      "date": "Jun 2026",
+      "text": "Another update."
+    },
+    {
+      "date": "Mar 2026",
+      "text": "Another update."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science & Engineering",
+      "institution": "Bangladesh University of Business and Technology",
+      "institutionUrl": "",
+      "institutionLink": "none",
+      "period": "Expected: 2026",
+      "cgpa": "3.81 / 4.00",
+      "description": "Add thesis, final-year project or coursework details here."
+    },
+    {
+      "degree": "Higher Secondary Certificate (HSC)",
+      "institution": "Dhaka Commerce College",
+      "institutionUrl": "",
+      "institutionLink": "none",
+      "period": "2021",
+      "cgpa": "5.00 / 5.00",
+      "description": ""
+    }
+  ],
+  "skills": {
+    "category1": {
+      "title": "Programming & Machine Learning",
+      "subtitle": "Languages and core computer science",
+      "icon": "fa-solid fa-code",
+      "color": "blue",
+      "bulletStyle": "chip",
+      "chip": {
+        "layout": "inline",
+        "shape": "pill",
+        "showIcon": true
+      },
+      "bullets": [
+        "C",
+        "C++",
+        "Java",
+        "Python",
+        "PHP",
+        "TypeScript",
+        "Data Structures",
+        "Algorithms",
+        "Problem Solving",
+        "OOP",
+        "Machine Learning",
+        "Deep Learning",
+        "CNN",
+        "TensorFlow Lite"
+      ]
+    },
+    "category2": {
+      "title": "Web, Databases & Tools",
+      "subtitle": "Stack I build with",
+      "icon": "fa-solid fa-layer-group",
+      "color": "teal",
+      "bulletStyle": "bullet",
+      "bullets": [
+        "Web Development: HTML, CSS, Bootstrap, Next.js, Tailwind CSS, Laravel, REST API",
+        "Database: MySQL, PostgreSQL, MongoDB, Firebase, Supabase",
+        "Authentication: Laravel Sanctum, Supabase Auth",
+        "Tools: Git, GitHub, VS Code, IntelliJ IDEA, Android Studio, XAMPP, Vercel"
+      ]
+    }
+  },
+  "pubCategories": [
+  { "id": "all", "label": "All Manuscripts" },
+  { "id": "published", "label": "Published" },
+  { "id": "accepted", "label": "Accepted" },
+  { "id": "under_review", "label": "Under Review" },
+  { "id": "preprint", "label": "Preprint" }
+],
+"publications": [
+  {
+    "id": 1,
+    "title": "Robust Graph Neural Networks Under Noisy Graphs: A Comparative Study of Adaptive and Learnable Edge Reliability",
+    "authors": "Md. Neam Mia, Co-Author A, Co-Author B",
+    "journal": "IEEE i-COSTE 2026 (Conference)",
+    "journalUrl": "",
+    "journalLink": "none",
+    "year": "2026",
+    "category": "accepted",
+    "isFirstAuthor": false,
+    "doi": "",
+    "tags": "Graph Neural Networks, Noisy Graphs, Edge Reliability"
+  }
+],
+  
+  "awards": [
+    {
+      "title": "Upazila First Student Award",
+      "org": "Awarding Organisation",
+      "orgUrl": "",
+      "orgLink": "none",
+      "period": "Year",
+      "meta": "Academic Achievement",
+      "detail": "Strong academic performance with consistent semester results.",
+      "icon": "fa-solid fa-trophy"
+    },
+    {
+      "title": "Scholarship or Award Name",
+      "org": "Awarding Organisation",
+      "orgUrl": "https://example.org",
+      "orgLink": "link",
+      "period": "2025",
+      "meta": "Merit-based",
+      "detail": "Write a longer description of the award here. If it is longer than two lines, a 'more' link appears automatically.",
+      "icon": "fa-solid fa-graduation-cap",
+      "certImages": [
+        "https://picsum.photos/id/1015/1000/700"
+      ],
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certLabel": "View certificate",
+      "certColor": "#b7791f"
+    }
+  ],
+  "experience": [
+    {
+      "institution": "Phitron",
+      "institutionUrl": "",
+      "institutionLink": "none",
+      "badge": "Training",
+      "imgPos": "right",
+      "imagesLabel": "Proof of employment",
+      "images": [],
+      "roles": [
+        {
+          "title": "AI & Machine Learning",
+          "startDate": "",
+          "endDate": "",
+          "period": "Ongoing",
+          "description": ""
+        },
+        {
+          "title": "Computer Science Fundamentals",
+          "startDate": "",
+          "endDate": "",
+          "period": "Completed",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "institution": "Your Workplace",
+      "institutionUrl": "https://example.org",
+      "institutionLink": "link",
+      "badge": "Current appointment",
+      "imgPos": "right",
+      "imagesLabel": "Proof of employment",
+      "images": [
+        "https://picsum.photos/id/1025/1000/700"
+      ],
+      "roles": [
+        {
+          "title": "Your Job Title",
+          "startDate": "Jan 2025",
+          "endDate": "Present",
+          "description": "What you do in this role. Use a new line for a new point."
+        }
+      ]
+    }
+  ],
+  "extracurricular": [
+    {
+      "club": "Your Club or Society",
+      "link": "https://example.org/club",
+      "linkMode": "link",
+      "badge": "Member",
+      "imgPos": "right",
+      "imagesLabel": "View images",
+      "images": [
+        "https://picsum.photos/id/1035/1000/700"
+      ],
+      "roles": [
+        {
+          "role": "Your Role",
+          "period": "2023 - 2024",
+          "description": "What you did in this role."
+        },
+        {
+          "role": "Another Role",
+          "period": "2021 - 2022",
+          "description": ""
+        }
+      ]
+    }
+  ],
+  "galleryAlbums": [
+    "All Photos",
+    "Album One",
+    "Album Two"
+  ],
+  "gallery": [
+    {
+      "imgUrl": "https://picsum.photos/id/1043/800/600",
+      "title": "Photo title",
+      "caption": "Short caption for this photo.",
+      "album": "Album One",
+      "category": "Category"
+    },
+    {
+      "imgUrl": "https://picsum.photos/id/1050/800/600",
+      "title": "Photo title",
+      "caption": "Short caption for this photo.",
+      "album": "Album One",
+      "category": "Category"
+    },
+    {
+      "imgUrl": "https://picsum.photos/id/1060/800/600",
+      "title": "Photo title",
+      "caption": "Short caption for this photo.",
+      "album": "Album Two",
+      "category": "Category"
+    },
+    {
+      "imgUrl": "https://picsum.photos/id/1070/800/600",
+      "title": "Photo title",
+      "caption": "Short caption for this photo.",
+      "album": "Album Two",
+      "category": "Category"
+    }
+  ],
+  "references": [
+    {
+      "name": "Referee Name",
+      "title": "Professor",
+      "dept": "Department, University",
+      "deptUrl": "",
+      "deptLink": "none",
+      "email": "referee1@example.edu",
+      "badge": "Supervisor",
+      "photoUrl": ""
+    },
+    {
+      "name": "Referee Name",
+      "title": "Associate Professor",
+      "dept": "Department, University",
+      "email": "referee2@example.edu",
+      "badge": "Mentor",
+      "photoUrl": ""
+    }
+  ],
+  "recommendations": [
+    {
+      "quote": "A short recommendation quote about your work, written by a supervisor or colleague.",
+      "name": "Recommender Name",
+      "designation": "Professor",
+      "organization": "Their University",
+      "email": "recommender@example.edu",
+      "photoUrl": ""
+    },
+    {
+      "quote": "Another short recommendation quote.",
+      "name": "Another Recommender",
+      "designation": "Senior Engineer",
+      "organization": "Their Company",
+      "email": "",
+      "photoUrl": ""
+    }
+  ],
+  "customSections": [
+    {
+      "id": "projects",
+      "title": "Projects",
+      "eyebrow": "Selected Work",
+      "navLabel": "Projects",
+      "showInNav": true,
+      "content": "**School Management SaaS Platform**\nLaravel | PHP | PostgreSQL | Next.js | TypeScript | Tailwind CSS | Laravel Sanctum\n[github.com/neamrohan/School-Saas](https://github.com/neamrohan/School-Saas)\n\n- Developed a multi-school SaaS platform with separate access for Super Admin, School Admin, Teacher, and Student.\n- Built a Laravel REST API with PostgreSQL for school and user management.\n- Implemented role-based authentication and authorization using Laravel Sanctum.\n- Implemented school-specific data access, allowing School Admins to manage their own school's information.\n- Developed a Next.js and TypeScript frontend integrated with the Laravel backend.\n- Added academic management features including classes, sections, shifts, groups/trades, students, teachers, and transportation.\n- Designed the system with a shared backend architecture for multiple schools, providing a foundation for scalable SaaS deployment.\n\n**IRO – Fashion E-commerce Platform**\nNext.js | TypeScript | Supabase | Tailwind CSS | Vercel\nLive: [iro-bangladesh.vercel.app](https://iro-bangladesh.vercel.app)\n\n- Developed a full-stack fashion e-commerce platform for browsing and managing women's fashion products.\n- Integrated Supabase PostgreSQL for product and category data management and Supabase Storage for product image handling.\n- Implemented authentication and role-based access with Supabase Auth, including customer and admin functionality.\n- Built dynamic product categories, subcategories, filtering, sorting, and responsive navigation for a seamless shopping experience.\n- Developed an admin management system to add, update, and manage products and categories.\n- Designed a responsive and mobile-friendly UI using Next.js and Tailwind CSS.\n- Deployed the production application on Vercel with Supabase backend integration.\n\n**Bookshop Management Application**\nJava | Firebase\n\n- Built a management system for books, customers, inventory, and transactions.\n- Implemented CRUD operations and relational database integration."
+    },
+    {
+      "id": "coursework",
+      "title": "Coursework & Languages",
+      "eyebrow": "Additional Information",
+      "navLabel": "",
+      "showInNav": false,
+      "content": "**Relevant coursework:** Data Structures & Algorithms | Object-Oriented Programming | DBMS | Operating Systems | Computer Networks | Software Engineering | Machine Learning | Artificial Intelligence\n\n**Languages:** Bengali (Native) | English (Professional Working Proficiency)"
+    }
+  ],
+  "sectionCopies": [],
+  "sectionVisibility": {},
+  "sectionOrder": [
+    "about",
+    "aboutMe",
+    "metrics",
+    "researchFocus",
+    "focusKeywords",
+    "education",
+    "skills",
+    "projects",
+    "publications",
+    "awards",
+    "experience",
+    "extracurricular",
+    "gallery",
+    "references",
+    "recommendations",
+    "coursework",
+    "contact"
+  ],
+  "siteText": {
+    "title": "Md. Neam Mia | Portfolio",
+    "navTitle": "CSE Student",
+    "heroBadge": "",
+    "footerTitle": "Computer Science & Engineering Student"
+  },
+  "typography": {},
+  "layout": {
+    "twoCol": true,
+    "colLeft": 30,
+    "sectionGap": 36,
+    "subGap": 14,
+    "pubCardOpacity": 60,
+    "showIcon": false,
+    "showNum": false
+  },
+  "sectionSettings": {
+    "metrics": {
+      "countUp": true,
+      "countDuration": 1800,
+      "countEasing": "easeOut"
+    },
+    "gallery": {
+      "autoSlide": true
+    },
+    "education": {
+      "thickLine": true
+    }
+  },
+  "pageBg": {},
+  "globalStyles": {},
+  "navStyle": {
+    "sticky": true,
+    "autoHide": false,
+    "blur": true
+  },
+  "analytics": {}
+}
