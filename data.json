@@ -97,9 +97,8 @@
   },
   "aboutMe": {
     "title": "Hi,This is Neam",
-    "subtitle": "A one-line summary of who you are",
-    "description": "First paragraph about you.\n\nSecond paragraph: your journey, interests and goals.",
-    "left": false
+   
+    "description": "I am Md. Neam Mia, a Computer Science and Engineering student passionate about software development, problem-solving, and emerging technologies. I have experience building full-stack applications and a growing interest in Artificial Intelligence and Machine Learning. I strive to develop innovative solutions and continuously enhance my technical skills."
   },
   "metrics": [
     {
