@@ -39,17 +39,17 @@
     ],
     "focusTags": [
       {
-        "text": "Keyword One",
+        "text": "AI/ML Engineering",
         "color": "blue",
         "icon": "fas fa-dna"
       },
       {
-        "text": "Keyword Two",
+        "text": "Machine Learning",
         "color": "teal",
         "icon": "fas fa-virus"
       },
       {
-        "text": "Keyword Three",
+        "text": "Deep Learning",
         "color": "violet",
         "icon": "fas fa-microscope"
       },
@@ -69,8 +69,8 @@
         "icon": "fas fa-flask"
       }
     ],
-    "researchInterests": "Describe your main interests here. This text appears in the large card of the Research Focus section.",
-    "researchPhilosophy": "Describe how you approach a problem: your method, your values, how you work with others.",
+    "researchInterests": " My research interests include Artificial Intelligence, Machine Learning, Deep Learning, and Graph Neural Networks. I am particularly interested in developing robust and reliable learning models that perform effectively under noisy and uncertain data conditions.",
+    "researchPhilosophy": "I approach problems through systematic analysis, logical reasoning, and experimentation. I break complex problems into smaller tasks, explore suitable algorithms, implement solutions, and evaluate their performance to achieve efficient and reliable results.",
     "currentResearch": "Describe what you are working on right now.",
     "contactIntro": "Feel free to reach out for collaborations, questions, or opportunities.",
     "contactSubject": "Message from your portfolio website",
@@ -301,8 +301,8 @@
   ],
   "extracurricular": [
     {
-      "club": "Your Club or Society",
-      "link": "https://example.org/club",
+      "club": "BASIS Student Forum – BUBT Chapter",
+      "link": "https://basis.org.bd",
       "linkMode": "link",
       "badge": "Member",
       "imgPos": "right",
@@ -312,9 +312,9 @@
       ],
       "roles": [
         {
-          "role": "Your Role",
-          "period": "2023 - 2024",
-          "description": "What you did in this role."
+          "role": "General Member",
+          "period": "Ongoing",
+          "description": "Member of BASIS Student Forum, BUBT Chapter, engaging with technology-related activities, innovation, and professional development opportunities."
         },
         {
           "role": "Another Role",
