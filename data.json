@@ -39,19 +39,34 @@
     ],
     "focusTags": [
       {
-        "text": "AI/ML Engineering",
+        "text": "Artificial Intelligence",
         "color": "blue",
-        "icon": "fas fa-dna"
+        "icon": "fas fa-brain"
       },
       {
         "text": "Machine Learning",
         "color": "teal",
-        "icon": "fas fa-virus"
+        "icon": "fas fa-gears"
       },
       {
         "text": "Deep Learning",
         "color": "violet",
-        "icon": "fas fa-microscope"
+        "icon": "fas fa-layer-group"
+      },
+      {
+        "text": "Graph Neural Networks",
+        "color": "amber",
+        "icon": "fas fa-diagram-project"
+      },
+      {
+        "text": "Robust & Reliable Learning",
+        "color": "rose",
+        "icon": "fas fa-shield-halved"
+      },
+      {
+        "text": "Noisy & Uncertain Data",
+        "color": "emerald",
+        "icon": "fas fa-wave-square"
       }
     ],
     "researchInterests": " My research interests include Artificial Intelligence, Machine Learning, Deep Learning, and Graph Neural Networks. I am particularly interested in developing robust and reliable learning models that perform effectively under noisy and uncertain data conditions.",
