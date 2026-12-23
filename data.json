@@ -78,11 +78,11 @@
       "showTree": true,
       "photoPos": {
         "desktop": "left",
-        "mobile": "left"
+        "mobile": "top"
       },
       "align": {
         "desktop": "center",
-        "mobile": "left"
+        "mobile": "center"
       },
       "bgType": "default",
       "overlay": 0,

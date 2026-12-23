@@ -360,7 +360,8 @@ button{font:inherit;color:inherit;cursor:pointer}
  .hero-grid.has-av.mpos-right .hero-av{order:0;justify-self:end}
  .hero-grid.has-av.mpos-top{grid-template-columns:minmax(0,1fr);grid-template-areas:"ph" "id" "rest"}
  .hero-grid.has-av.mpos-bottom{grid-template-columns:minmax(0,1fr);grid-template-areas:"id" "rest" "ph"}
- .hero-grid.has-av.mpos-top .hero-av,.hero-grid.has-av.mpos-bottom .hero-av{--avm:100px;order:0}
+ .hero-grid.has-av.mpos-top .hero-av,.hero-grid.has-av.mpos-bottom .hero-av{--avm:min(62vw,240px);order:0;padding:4px;border-radius:24px}
+ .hero-grid.has-av.mpos-top .hero-av img,.hero-grid.has-av.mpos-bottom .hero-av img{border-radius:20px}
  .hero-grid:not(.has-av){grid-template-columns:minmax(0,1fr);grid-template-areas:"id" "rest"}
  .hero-grid.mal-center .hero-ident,.hero-grid.mal-center .hero-rest{text-align:center;align-items:center}
  .hero-grid.mal-right .hero-ident,.hero-grid.mal-right .hero-rest{text-align:right;align-items:flex-end}
