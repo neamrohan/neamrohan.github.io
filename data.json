@@ -5,9 +5,9 @@
     "headerTitle": "CSE Student",
     "position": "Computer Science & Engineering Student",
     "institution": "Bangladesh University of Business and Technology",
-    "institutionUrl": "https://example.edu",
+    "institutionUrl": "",
     "institutionLink": "none",
-    "tagline": "Your tagline, e.g. Open to internships and collaborations",
+    "tagline": "",
     "address": "Dhaka, Bangladesh",
     "email": "22235103602@cse.bubt.edu.bd",
     "avatarUrl": "Images/Photo.jpeg",
@@ -27,14 +27,6 @@
       {
         "name": "GitHub",
         "url": "https://github.com/neamrohan"
-      },
-      {
-        "name": "Codeforces",
-        "url": "https://codeforces.com/"
-      },
-      {
-        "name": "HackerRank",
-        "url": "https://www.hackerrank.com/"
       }
     ],
     "focusTags": [
@@ -52,28 +44,13 @@
         "text": "Deep Learning",
         "color": "violet",
         "icon": "fas fa-microscope"
-      },
-      {
-        "text": "Keyword Four",
-        "color": "amber",
-        "icon": "fas fa-laptop-code"
-      },
-      {
-        "text": "Keyword Five",
-        "color": "rose",
-        "icon": "fas fa-chart-line"
-      },
-      {
-        "text": "Keyword Six",
-        "color": "emerald",
-        "icon": "fas fa-flask"
       }
     ],
     "researchInterests": " My research interests include Artificial Intelligence, Machine Learning, Deep Learning, and Graph Neural Networks. I am particularly interested in developing robust and reliable learning models that perform effectively under noisy and uncertain data conditions.",
     "researchPhilosophy": "I approach problems through systematic analysis, logical reasoning, and experimentation. I break complex problems into smaller tasks, explore suitable algorithms, implement solutions, and evaluate their performance to achieve efficient and reliable results.",
-    "currentResearch": "Describe what you are working on right now.",
+    "currentResearch": "",
     "contactIntro": "Feel free to reach out for collaborations, questions, or opportunities.",
-    "contactSubject": "Message from your portfolio website",
+    "contactSubject": "Message from portfolio website",
     "hero": {
       "showTree": true,
       "photoPos": {
@@ -123,19 +100,7 @@
   "news": [
     {
       "date": "Nov 2026",
-      "text": "Your most recent update goes here."
-    },
-    {
-      "date": "Sep 2026",
-      "text": "Another update."
-    },
-    {
-      "date": "Jun 2026",
-      "text": "Another update."
-    },
-    {
-      "date": "Mar 2026",
-      "text": "Another update."
+      "text": "Presented our paper on robust Graph Neural Networks under noisy graphs at the 12th IEEE i-COSTE 2026, Cox's Bazar."
     }
   ],
   "education": [
@@ -146,7 +111,7 @@
       "institutionLink": "none",
       "period": "Expected: 2026",
       "cgpa": "3.81 / 4.00",
-      "description": "Add thesis, final-year project or coursework details here."
+      "description": ""
     },
     {
       "degree": "Higher Secondary Certificate (HSC)",
@@ -231,30 +196,13 @@
   "awards": [
     {
       "title": "Upazila First Student Award",
-      "org": "Awarding Organisation",
+      "org": "",
       "orgUrl": "",
       "orgLink": "none",
-      "period": "Year",
+      "period": "",
       "meta": "Academic Achievement",
       "detail": "Strong academic performance with consistent semester results.",
       "icon": "fa-solid fa-trophy"
-    },
-    {
-      "title": "Scholarship or Award Name",
-      "org": "Awarding Organisation",
-      "orgUrl": "https://example.org",
-      "orgLink": "link",
-      "period": "2025",
-      "meta": "Merit-based",
-      "detail": "Write a longer description of the award here. If it is longer than two lines, a 'more' link appears automatically.",
-      "icon": "fa-solid fa-graduation-cap",
-      "certImages": [
-        "https://picsum.photos/id/1015/1000/700"
-      ],
-      "certMethod": "modal",
-      "certStyle": "button",
-      "certLabel": "View certificate",
-      "certColor": "#b7791f"
     }
   ],
   "experience": [
@@ -282,25 +230,6 @@
           "description": ""
         }
       ]
-    },
-    {
-      "institution": "Your Workplace",
-      "institutionUrl": "https://example.org",
-      "institutionLink": "link",
-      "badge": "Current appointment",
-      "imgPos": "right",
-      "imagesLabel": "Proof of employment",
-      "images": [
-        "https://picsum.photos/id/1025/1000/700"
-      ],
-      "roles": [
-        {
-          "title": "Your Job Title",
-          "startDate": "Jan 2025",
-          "endDate": "Present",
-          "description": "What you do in this role. Use a new line for a new point."
-        }
-      ]
     }
   ],
   "extracurricular": [
@@ -311,96 +240,22 @@
       "badge": "Member",
       "imgPos": "right",
       "imagesLabel": "View images",
-      "images": [
-        "https://picsum.photos/id/1035/1000/700"
-      ],
+      "images": [],
       "roles": [
         {
           "role": "General Member",
           "period": "Ongoing",
           "description": "Member of BASIS Student Forum, BUBT Chapter, engaging with technology-related activities, innovation, and professional development opportunities."
-        },
-        {
-          "role": "Another Role",
-          "period": "2021 - 2022",
-          "description": ""
         }
       ]
     }
   ],
   "galleryAlbums": [
-    "All Photos",
-    "Album One",
-    "Album Two"
+    "All Photos"
   ],
-  "gallery": [
-    {
-      "imgUrl": "https://picsum.photos/id/1043/800/600",
-      "title": "Photo title",
-      "caption": "Short caption for this photo.",
-      "album": "Album One",
-      "category": "Category"
-    },
-    {
-      "imgUrl": "https://picsum.photos/id/1050/800/600",
-      "title": "Photo title",
-      "caption": "Short caption for this photo.",
-      "album": "Album One",
-      "category": "Category"
-    },
-    {
-      "imgUrl": "https://picsum.photos/id/1060/800/600",
-      "title": "Photo title",
-      "caption": "Short caption for this photo.",
-      "album": "Album Two",
-      "category": "Category"
-    },
-    {
-      "imgUrl": "https://picsum.photos/id/1070/800/600",
-      "title": "Photo title",
-      "caption": "Short caption for this photo.",
-      "album": "Album Two",
-      "category": "Category"
-    }
-  ],
-  "references": [
-    {
-      "name": "Referee Name",
-      "title": "Professor",
-      "dept": "Department, University",
-      "deptUrl": "",
-      "deptLink": "none",
-      "email": "referee1@example.edu",
-      "badge": "Supervisor",
-      "photoUrl": ""
-    },
-    {
-      "name": "Referee Name",
-      "title": "Associate Professor",
-      "dept": "Department, University",
-      "email": "referee2@example.edu",
-      "badge": "Mentor",
-      "photoUrl": ""
-    }
-  ],
-  "recommendations": [
-    {
-      "quote": "A short recommendation quote about your work, written by a supervisor or colleague.",
-      "name": "Recommender Name",
-      "designation": "Professor",
-      "organization": "Their University",
-      "email": "recommender@example.edu",
-      "photoUrl": ""
-    },
-    {
-      "quote": "Another short recommendation quote.",
-      "name": "Another Recommender",
-      "designation": "Senior Engineer",
-      "organization": "Their Company",
-      "email": "",
-      "photoUrl": ""
-    }
-  ],
+  "gallery": [],
+  "references": [],
+  "recommendations": [],
   "customSections": [
     {
       "id": "projects",
@@ -420,7 +275,7 @@
     }
   ],
   "sectionCopies": [],
-  "sectionVisibility": {},
+  "sectionVisibility": { "gallery": false, "references": false, "recommendations": false },
   "sectionOrder": [
     "about",
     "aboutMe",
