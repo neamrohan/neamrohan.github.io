@@ -1359,7 +1359,7 @@ function pubCard(p, d, re) {
 
     + (doi ? `<span class="spacer"></span><a class="xbtn" href="${esc(doi.url)}" target="_blank" rel="noopener noreferrer">${doi.isDoi && has(siteText('doi')) ? esc(siteText('doi')) + ': ' : ''}${esc(doi.label)}<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>` : '');
   return `<article class="pub${dt ? '' : ' no-year'}" data-acc="${st.acc}">${dt ? `<div class="pub-y"><b>${dt.y}</b>${dt.sub ? `<small>${esc(dt.sub)}</small>` : ''}</div>` : ''}
-    <div class="pub-body">${meta ? `<div class="pub-meta">${meta}</div>` : ''}${has(p.title) ? `<h3>${esc(t(p.title))}</h3>` : ''}${au ? `<p class="pub-au">${au}</p>` : ''}${jr ? `<p class="pub-j">${jr}</p>` : ''}${tags.length ? `<div class="chips">${tags.map(x => `<span class="chip line">${esc(x)}</span>`).join('')}</div>` : ''}</div></article>`;
+    <div class="pub-body">${meta ? `<div class="pub-meta">${meta}</div>` : ''}${has(p.title) ? `<h3>${esc(t(p.title))}</h3>` : ''}${au ? `<p class="pub-au">${au}</p>` : ''}${jr ? `<p class="pub-j">${jr}</p>` : ''}${tags.length ? `<div class="chips">${tags.map(x => `<span class="chip line">${esc(x)}</span>`).join('')}</div>` : ''}${certBtn(p, p.title) ? `<div class="cert-row">${certBtn(p, p.title)}</div>` : ''}</div></article>`;
 }
 function pubListHTML(id) {
   const s = REG[id], st = UI[id], d = s.data, q = st.q.trim().toLowerCase(), re = meRegex();

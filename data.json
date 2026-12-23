@@ -212,15 +212,19 @@
   {
     "id": 1,
     "title": "Robust Graph Neural Networks Under Noisy Graphs: A Comparative Study of Adaptive and Learnable Edge Reliability",
-    "authors": "Md. Neam Mia, Co-Author A, Co-Author B",
-    "journal": "IEEE i-COSTE 2026 (Conference)",
+    "authors": "Md. Navid Tanzim, Md. Neam Mia, Md. Arman Arafat Rakib, Md. Imtiaj Nobel, Md. Ashiqur Rahman",
+    "journal": "12th IEEE International Conference on Sustainable Technology and Engineering (i-COSTE 2026), Cox's Bazar, Bangladesh",
     "journalUrl": "",
     "journalLink": "none",
     "year": "2026",
-    "category": "accepted",
+    "category": "published",
     "isFirstAuthor": false,
     "doi": "",
-    "tags": "Graph Neural Networks, Noisy Graphs, Edge Reliability"
+    "tags": "Graph Neural Networks, Noisy Graphs, Edge Reliability",
+    "certImages": ["Images/CertificateConference.jpeg"],
+    "certMethod": "modal",
+    "certStyle": "button",
+    "certLabel": "Certificate of Presentation"
   }
 ],
   
