@@ -354,7 +354,7 @@ button{font:inherit;color:inherit;cursor:pointer}
  .hero-main{display:contents}
  .hero-ident{grid-area:id;display:flex;flex-direction:column;gap:.55rem;min-width:0}
  .hero-rest{grid-area:rest;display:flex;flex-direction:column;gap:.9rem;min-width:0}
- .hero-av{grid-area:ph;--avm:76px;width:var(--avm);justify-self:start}
+ .hero-av{grid-area:ph;--avm:92px;width:var(--avm);justify-self:start}
  .hero-grid.has-av.mpos-left{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"ph id" "rest rest"}
  .hero-grid.has-av.mpos-right{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"id ph" "rest rest"}
  .hero-grid.has-av.mpos-right .hero-av{order:0;justify-self:end}
@@ -532,8 +532,9 @@ input:not([type=submit]):not([type=button]),textarea,select{cursor:auto}
 .two-col .side-col .hero-grid.al-left .hero-ident,.two-col .side-col .hero-grid.al-left .hero-rest,.two-col .side-col .hero-grid.al-left .hero-main{align-items:flex-start;text-align:left}.two-col .side-col .hero-grid.al-right .hero-ident,.two-col .side-col .hero-grid.al-right .hero-rest,.two-col .side-col .hero-grid.al-right .hero-main{align-items:flex-end;text-align:right}
 .two-col .side-col .hero-grid.al-left .chips,.two-col .side-col .hero-grid.al-left .socials,.two-col .side-col .hero-grid.al-left .hero-addr{justify-content:flex-start}.two-col .side-col .hero-grid.al-right .chips,.two-col .side-col .hero-grid.al-right .socials,.two-col .side-col .hero-grid.al-right .hero-addr{justify-content:flex-end}
 .two-col .side-col .hero-av{justify-self:center!important;order:0!important}
-:where(.two-col .side-col) .hero-av{width:104px;margin:0}
-:where(.two-col .side-col) .hero h1{font-size:var(--h1-size,1.3rem)}
+:where(.two-col .side-col) .hero-av{width:min(82%,280px);margin:0 0 .3rem;padding:4px;border-radius:26px}
+:where(.two-col .side-col) .hero-av img{border-radius:22px}
+:where(.two-col .side-col) .hero h1{font-size:var(--h1-size,clamp(1.6rem,2.3vw,2.1rem));line-height:1.1}
 :where(.two-col .side-col) .hero-pos{font-size:var(--pos-size,.9rem)}
 :where(.two-col .side-col) .hero-inst{font-size:.84rem}
 :where(.two-col .side-col) .hero-bio{font-size:var(--bio-size,.78rem);text-align:left}

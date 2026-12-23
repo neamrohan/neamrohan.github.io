@@ -81,7 +81,7 @@
         "mobile": "left"
       },
       "align": {
-        "desktop": "left",
+        "desktop": "center",
         "mobile": "left"
       },
       "bgType": "default",
